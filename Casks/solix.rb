@@ -1,6 +1,6 @@
 cask "solix" do
   version "1.0.4"
-  sha256 "df53777af3f703f57681fb09e929092f28c35f517000f3cfff43d45c00b03665"
+  sha256 "488d66979a0db3d14a18a9a502393a0e1860049efa47fc16d93754c147289d4d"
 
   url "https://solix.fyi/Solix-macOS.zip"
   name "Solix"
